@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "apps",
-    "slug": "apps",
+    "name": "LaoDong",
+    "slug": "laodong",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
